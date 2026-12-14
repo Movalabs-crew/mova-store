@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 path = r"C:\Users\someo\Documents\Codex\bounty_work\mova-new\lib\stellar\orders.ts"
 with open(path, "r", encoding="utf-8") as fh:
     content = fh.read()
