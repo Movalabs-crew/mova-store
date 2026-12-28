@@ -39,3 +39,4 @@ coverage/
 
 # Local-only issue roadmap — never publish future bounty issues
 ISSUE_DRAFTS.md
+config.bat
